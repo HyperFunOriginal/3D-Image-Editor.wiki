@@ -12,8 +12,8 @@
 
 ## Utilisation et la Principle de Fonctionnement
 
-Le logiciel 3D-Image-Editor fonctionne par un système des noeuds qui sont liés aux autres noeuds. Les informations sont transmises par les connexions entre noeuds.
+Le logiciel 3D-Image-Editor fonctionne grâce à un système de noeuds qui sont reliés les un aux autres. Les informations sont transmises par les connexions entre noeuds.
 
-Les noeuds attendent que toutes ses entrées soient prêtes, avant d'éxecuter, après que le bouton "démarrer" soit appuyé.
+Les noeuds attendent que toutes leurs entrées soient prêtes, avant d'éxecuter, lorsque le bouton "démarrer" est appuyé.
 
 Donc, [incomplet...]
